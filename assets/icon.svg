@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="상비약 세이프체크 아이콘">
+  <rect width="128" height="128" rx="24" fill="#0f766e"/>
+  <path d="M64 18l38 14v28c0 25-15 43-38 52-23-9-38-27-38-52V32l38-14z" fill="#dff4ef"/>
+  <path d="M56 37h16v20h20v16H72v20H56V73H36V57h20V37z" fill="#0f766e"/>
+  <path d="M43 89l42-42" stroke="#b45309" stroke-width="9" stroke-linecap="round"/>
+</svg>

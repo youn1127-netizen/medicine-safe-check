@@ -1,0 +1,17 @@
+{
+  "name": "상비약 세이프체크",
+  "short_name": "세이프체크",
+  "description": "만성질환별 일반의약품 복용 주의 성분을 확인하는 모바일 PWA",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#eef6f3",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
